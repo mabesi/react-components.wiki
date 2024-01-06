@@ -1,3 +1,7 @@
+## Description
+
+React component to build form fields from a .json configuration object.
+
 ## Basic Usage
 
 To use this component do this:
